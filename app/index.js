@@ -762,6 +762,15 @@ function initializeUI() {
     // no-op: identity widget not available in this environment
   }
 
+  // Ensure we show the login prompt once the widget is ready
+  if (ui.netlifyIdentity && typeof ui.netlifyIdentity.on === 'function') {
+    ui.netlifyIdentity.on('init', (user) => {
+      if (!user && typeof ui.netlifyIdentity.open === 'function') {
+        ui.netlifyIdentity.open('login');
+      }
+    });
+  }
+
   var user = (ui.netlifyIdentity && typeof ui.netlifyIdentity.currentUser === 'function')
     ? ui.netlifyIdentity.currentUser()
     : null;
@@ -784,11 +793,7 @@ function initializeUI() {
     });
   }
 
-  if (user == null) {
-  if (ui.netlifyIdentity && typeof ui.netlifyIdentity.open === 'function') {
-      ui.netlifyIdentity.open("signup"); // open the modal to the signup tab
-    }
-  } else {
+  if (user != null) {
     ui.connectDialog.username(
       user.user_metadata.full_name.replace(/[\s]+/g, "_")
     );
