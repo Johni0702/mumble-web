@@ -45,11 +45,10 @@
     "mumble-client": "github:johni0702/mumble-client#f73a08b",
     "mumble-client-codecs-browser": "^1.2.0",
     "mumble-client-websocket": "github:johni0702/mumble-client-websocket#5b0ed8d",
-    "node-sass": "^4.14.1",
     "patch-package": "^6.2.1",
     "raw-loader": "^4.0.2",
     "regexp-replace-loader": "1.0.1",
-    "sass-loader": "^8.0.2",
+    "sass-loader": "^12.0.0",
     "stream-chunker": "^1.2.8",
     "subworkers": "^1.0.1",
     "to-arraybuffer": "^1.0.1",
@@ -58,7 +57,8 @@
     "web-audio-buffer-queue": "^1.1.0",
     "webpack": "^4.44.2",
     "webpack-cli": "^3.3.12",
-    "worker-loader": "^2.0.0"
+    "worker-loader": "^2.0.0",
+    "sass": "^1.49.0"
   },
   "optionalDependencies": {}
 }
