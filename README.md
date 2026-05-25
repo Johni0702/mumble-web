@@ -1,4 +1,10 @@
-# mumble-web
+# mumble-web (fork)
+
+> **This is a maintained fork of [johni0702/mumble-web](https://github.com/Johni0702/mumble-web), which is no longer actively maintained.**
+> Changes in this fork:
+> - Replaced `node-sass` with `sass` (modern Dart Sass) to fix the build
+> - Added disconnect button to the toolbar (from [PR #206](https://github.com/Johni0702/mumble-web/pull/206) by [Amanuense-del-diavolo](https://github.com/Amanuense-del-diavolo))
+> - Fixed missing `babel-loader` and `file-loader` dependencies
 
 mumble-web is an HTML5 [Mumble] client for use in modern browsers.
 
